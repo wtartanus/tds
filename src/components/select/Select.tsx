@@ -1,7 +1,4 @@
-type Option = {
-  value: string,
-  isSelected: boolean
-}
+import { type Option } from "../../types";
 
 type SelectProps = {
   options: Option[],
