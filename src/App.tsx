@@ -7,7 +7,7 @@ import { getCurrencies } from './utils/currencyApi';
 
 import Loader from "./components/loader/Loader";
 import CurrencyConverter from "./components/currencyConverter/currencyConverter";
-import ErrorMessage from "./components/error/ErrorMessage";
+import ErrorMessage from "./components/errorMessage/ErrorMessage";
 
 function App() {
   const [currencies, setCurrencies] = useState<Currency[]>([]);
