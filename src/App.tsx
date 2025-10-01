@@ -1,3 +1,7 @@
+import Select from "./components/select/Select"
+
+const currencies = ['PLN', 'USD', 'EUR'];
+
 function App() {
   return (
     <div className='h-screen flex justify-center items-center'>
@@ -8,19 +12,19 @@ function App() {
             type="text" 
             defaultValue={100}
           />
-          <select className="border p-2 rounded bg-white w-1/4" name="currency-1">
-            <option selected>PLN</option>
-            <option>USD</option>
-             <option>EUR</option>
-          </select>
+          <Select
+            options={currencies.map(value => ({ isSelected: false, value}))}
+            onChange={(val) => console.log(val)} 
+            htmlClass="w-1/4"
+          />
         </div>
         <div className="flex justify-between w-full items-center">
           <p className="mr-3 w-3/4">Converted amout placeholder</p>
-          <select className="border p-2 rounded bg-white w-1/4" name="currency-2">
-            <option>PLN</option>
-            <option selected>USD</option>
-            <option>EUR</option>
-          </select>
+          <Select
+            options={currencies.map(value => ({ isSelected: false, value}))}
+            onChange={(val) => console.log(val)} 
+            htmlClass="w-1/4"
+          />
         </div>
       </div>
     </div>
